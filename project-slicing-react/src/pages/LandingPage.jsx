@@ -1,5 +1,6 @@
 import React from "react";
-import { Layout } from "@/components/layout/Layout";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/features/landing/components/Hero";
 import { Stats } from "@/features/landing/components/Stats";
 import { Features } from "@/features/landing/components/Features";
@@ -9,12 +10,15 @@ import { FAQ } from "@/features/landing/components/FAQ";
 
 export const LandingPage = () => {
     return (
-        <Layout>
+        <body>
+            <Navbar></Navbar>
             <Hero></Hero>
             <Stats></Stats>
             <Features></Features>
             <Testimonials></Testimonials>
             <Pricing></Pricing>
-        </Layout>
+            <FAQ></FAQ>
+            <Footer></Footer>
+        </body>
     );
 };

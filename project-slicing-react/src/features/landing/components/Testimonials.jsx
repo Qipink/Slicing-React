@@ -24,8 +24,8 @@ const TestimonialDatas = [
 
 const Testimonials = () => {
     return (
-        <Container>
-            <section id="testimonials" variant="alt">
+        <section className="section section--alt" id="testimonials">
+            <Container>
                 <div className="section__head">
                     <h2 className="section__title">Loved by learners.</h2>
                     <p className="section__subtitle">
@@ -47,8 +47,8 @@ const Testimonials = () => {
                         </article>
                     ))}
                 </div>
-            </section>
-        </Container>
+            </Container >
+        </section>
     )
 }
 

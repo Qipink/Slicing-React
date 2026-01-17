@@ -18,7 +18,7 @@ const FAQS = [
 
 const FAQ = () => {
     return (
-        <section id="faq" variant="alt">
+        <section className="section section--alt" id="faq">
             <Container>
                 <div className="section__head">
                     <h2 className="section__title">FAQ</h2>

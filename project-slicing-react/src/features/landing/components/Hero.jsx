@@ -8,7 +8,7 @@ const Hero = () => {
         <section className="hero">
             <Container className="hero__inner">
                 <div className="hero__content">
-                    <Badge variant="standard" hasDot className="mb-4">
+                    <Badge variant="standard" hasDot className="hero__badge">
                         New: Weekly UI challenges for students
                     </Badge>
 
@@ -42,7 +42,7 @@ const Hero = () => {
                             <span className="rating__stars" aria-hidden="true">
                                 ★★★★★
                             </span>
-                            <span className="rating__text">Rated 5/5 stars on Trustpilot</span>
+                            <span className="rating__text">4.9/5 average rating</span>
                         </div>
                     </div>
                 </div>

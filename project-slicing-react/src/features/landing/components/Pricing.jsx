@@ -1,5 +1,6 @@
 import React from "react";
 import { Button } from "@/components/ui/Button";
+import { Container } from "@/components/ui/Container";
 
 const PLANS = [
     {
@@ -31,46 +32,48 @@ const PLANS = [
 
 const Pricing = () => {
     return (
-        <section id="pricing">
-            <div className="section__head">
-                <h2 className="section__title">Pricing</h2>
-                <p className="section__subtitle">
-                    Three cards with a highlighted plan. Great for component variants.
-                </p>
-            </div>
+        <section className="section" id="pricing">
+            <Container>
+                <div className="section__head">
+                    <h2 className="section__title">Pricing</h2>
+                    <p className="section__subtitle">
+                        Three cards with a highlighted plan. Great for component variants.
+                    </p>
+                </div>
 
-            <div className="grid grid--3">
-                {PLANS.map((plan) => (
-                    <article
-                        key={plan.name}
-                        className={`price-card ${plan.isFeatured ? "price-card--featured" : ""
-                            }`}>
-                        {plan.isFeatured && (
-                            <div className="price-card__tag">{plan.tag}</div>
-                        )}
-                        <h3 className="price-card__title">{plan.name}</h3>
-                        <p className="price-card__desc">{plan.desc}</p>
+                <div className="grid grid--3">
+                    {PLANS.map((plan) => (
+                        <article
+                            key={plan.name}
+                            className={`price-card ${plan.isFeatured ? "price-card--featured" : ""
+                                }`}>
+                            {plan.isFeatured && (
+                                <div className="price-card__tag">{plan.tag}</div>
+                            )}
+                            <h3 className="price-card__title">{plan.name}</h3>
+                            <p className="price-card__desc">{plan.desc}</p>
 
-                        <div className="price-card__price">
-                            <span className="price-card__currency">$</span>
-                            <span className="price-card__amount">{plan.price}</span>
-                            <span className="price-card__period">/mo</span>
-                        </div>
+                            <div className="price-card__price">
+                                <span className="price-card__currency">$</span>
+                                <span className="price-card__amount">{plan.price}</span>
+                                <span className="price-card__period">/mo</span>
+                            </div>
 
-                        <ul className="list list--compact">
-                            {plan.features.map((feature) => (
-                                <li key={feature} className="list__item">
-                                    <span className="check">✓</span> {feature}
-                                </li>
-                            ))}
-                        </ul>
+                            <ul className="list list--compact">
+                                {plan.features.map((feature) => (
+                                    <li key={feature} className="list__item">
+                                        <span className="check">✓</span> {feature}
+                                    </li>
+                                ))}
+                            </ul>
 
-                        <Button variant={plan.btnVariant} size="full" href="#">
-                            Choose {plan.name}
-                        </Button>
-                    </article>
-                ))}
-            </div>
+                            <Button variant={plan.btnVariant} size="full" href="#">
+                                Choose {plan.name}
+                            </Button>
+                        </article>
+                    ))}
+                </div>
+            </Container>
         </section>
     )
 }

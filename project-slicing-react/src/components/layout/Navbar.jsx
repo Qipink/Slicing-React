@@ -18,7 +18,7 @@ const Navbar = () => {
                     <span className="brand__text">Rifqi Rizqullah</span>
                 </a>
 
-                <div className="nav">
+                <div className="nav" aria-label="Primary">
                     {NavbarLinks.map((links) => (
                         <a key={links.name} href={links.href} className="nav__link">
                             {links.name}
